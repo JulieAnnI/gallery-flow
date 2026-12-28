@@ -1,0 +1,12 @@
+{
+    "galleries": [
+      {
+        "id": "gallery-001",
+        "name": "Autumn Portrait Session",
+        "description": "A collection of autumn portraits.",
+        "eventDate": "2026-10-18",
+        "photoCount": 0
+      }
+    ],
+    "photos": []
+  }
