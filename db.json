@@ -2,11 +2,281 @@
     "galleries": [
       {
         "id": "gallery-001",
-        "name": "Autumn Portrait Session",
-        "description": "A collection of autumn portraits.",
-        "eventDate": "2026-10-18",
-        "photoCount": 0
+        "name": "New York Botanical Gardens",
+        "description": "A collection of my photos from a trip to NY Botantical Gardens in 2018.",
+        "eventDate": "2018-10-13",
+        "coverPhoto": "images/covers/gallery-001.jpg",
+        "photoCount": 13
+      },
+      {
+        "id": "gallery-002",
+        "name": "Nonni's Garden",
+        "description": "A collection of photos of Nonni's garden in the spring",
+        "eventDate": "2018-04-12",
+        "coverPhoto": "images/covers/gallery-002.jpg",
+        "photoCount": 7
+      },
+      {
+        "id": "gallery-003",
+        "name": "Scenes Around Town",
+        "description": "A collection of moments captured around my town",
+        "eventDate": "2019-09-16",
+        "coverPhoto": "images/covers/gallery-003.jpg",
+        "photoCount": 8
       }
     ],
-    "photos": []
-  }
+   "photos": [
+    {
+      "id": "photo-001",
+      "galleryId": "gallery-001",
+      "filename": "DSC_9457.jpg",
+      "thumbnail": "images/thumbnails/autumn-portrait-001.jpg",
+      "image": "images/photos/new-york-botanical-gardens/DSC_9457.jpg",
+      "alt": "Oxidized copper statue featuring cherubs and horses outside of a gallery in gardens",
+      "sortOrder": 1
+    },
+    {
+      "id": "photo-002",
+      "galleryId": "gallery-001",
+      "filename": "DSC_9520.jpg",
+      "thumbnail": "images/thumbnails/autumn-portrait-002.jpg",
+      "image": "images/photos/new-york-botanical-gardens/DSC_9520.jpg",
+      "alt": "Close-up of spikey conifer tree branches",
+      "sortOrder": 2
+    },
+    {
+      "id": "photo-003",
+      "galleryId": "gallery-001",
+      "filename": "DSC_9525.jpg",
+      "thumbnail": "images/thumbnails/autumn-portrait-003.jpg",
+      "image": "images/photos/new-york-botanical-gardens/DSC_9525.jpg",
+      "alt": "Several conifer trees surrounding the grounds of the botanical garden",
+      "sortOrder": 3
+    },
+    {
+      "id": "photo-004",
+      "galleryId": "gallery-001",
+      "filename": "DSC_9574 (1).jpg",
+      "thumbnail": "images/thumbnails/autumn-portrait-004.jpg",
+      "image": "images/photos/new-york-botanical-gardens/DSC_9574 (1).jpg",
+      "alt": "Bright yellow leaves on a branch hanging over a path with people walking",
+      "sortOrder": 4
+    },
+    {
+      "id": "photo-005",
+      "galleryId": "gallery-001",
+      "filename": "DSC_9598.jpg",
+      "thumbnail": "images/thumbnails/autumn-portrait-005.jpg",
+      "image": "images/photos/new-york-botanical-gardens/DSC_9598.jpg",
+      "alt": "Green ground cover slightly touched by fall colors",
+      "sortOrder": 5
+    },
+    {
+      "id": "photo-006",
+      "galleryId": "gallery-001",
+      "filename": "DSC_9617.jpg",
+      "thumbnail": "images/thumbnails/autumn-portrait-006.jpg",
+      "image": "images/photos/new-york-botanical-gardens/DSC_9617.jpg",
+      "alt": "Small purple flower covered in dew drops",
+      "sortOrder": 6
+    },
+    {
+      "id": "photo-007",
+      "galleryId": "gallery-001",
+      "filename": "DSC_9711.jpg",
+      "thumbnail": "images/thumbnails/autumn-portrait-007.jpg",
+      "image": "images/photos/new-york-botanical-gardens/DSC_9711.jpg",
+      "alt": "Barely blooming wildflowers starting to wither in winter's grasp",
+      "sortOrder": 7
+    },
+    {
+      "id": "photo-008",
+      "galleryId": "gallery-001",
+      "filename": "DSC_9747.jpg",
+      "thumbnail": "images/thumbnails/autumn-portrait-008.jpg",
+      "image": "images/photos/new-york-botanical-gardens/DSC_9747.jpg",
+      "alt": "Glipse of a field of brush and trees between two craggy rocks",
+      "sortOrder": 8
+    },
+    {
+      "id": "photo-009",
+      "galleryId": "gallery-001",
+      "filename": "DSC_9758.jpg",
+      "thumbnail": "images/thumbnails/autumn-portrait-009.jpg",
+      "image": "images/photos/new-york-botanical-gardens/DSC_9758.jpg",
+      "alt": "A black squirrel enjoys a nut in the bough of a tree",
+      "sortOrder": 9
+    },
+    {
+      "id": "photo-010",
+      "galleryId": "gallery-001",
+      "filename": "autumn-portrait-010.jpg",
+      "thumbnail": "images/photos/new-york-botanical-gardens/DSC_9782.jpg",
+      "image": "images/photos/autumn-portrait-010.jpg",
+      "alt": "An assortment of textured gords in hues of autumn orange, green, and yellow",
+      "sortOrder": 10
+    },
+    {
+      "id": "photo-011",
+      "galleryId": "gallery-001",
+      "filename": "DSC_9794.jpg",
+      "thumbnail": "images/thumbnails/autumn-portrait-011.jpg",
+      "image": "images/photos/new-york-botanical-gardens/DSC_9794.jpg",
+      "alt": "A large, ornate greenhouse roof beckons in the botanical garden grounds",
+      "sortOrder": 11
+    },
+    {
+      "id": "photo-012",
+      "galleryId": "gallery-001",
+      "filename": "DSC_9877.jpg",
+      "thumbnail": "images/thumbnails/autumn-portrait-012.jpg",
+      "image": "images/photos/new-york-botanical-gardens/DSC_9877.jpg",
+      "alt": "Inside the large greenhouse, peering at the roof and tops of tropical trees and plants.",
+      "sortOrder": 12
+    },
+    {
+      "id": "photo-013",
+      "galleryId": "gallery-001",
+      "filename": "DSC_9941.jpg",
+      "thumbnail": "images/thumbnails/autumn-portrait-013.jpg",
+      "image": "images/photos/new-york-botanical-gardens/DSC_9941.jpg",
+      "alt": "Surrounded by a dark green tropical forest, but you can still see the white structure of the greenhouse peaking out",
+      "sortOrder": 13
+    },
+    {
+      "id": "photo-014",
+      "galleryId": "gallery-002",
+      "filename": "DSC_3241.jpg",
+      "thumbnail": "images/thumbnails/spring-portrait-001.jpg",
+      "image": "images/photos/nonni's-garden/DSC_3241.jpg",
+      "alt": "A worn fence missing several pickets surrounds Nonni's eclectic property",
+      "sortOrder": 1
+    },
+    {
+      "id": "photo-015",
+      "galleryId": "gallery-002",
+      "filename": "DSC_3285.jpg",
+      "thumbnail": "images/thumbnails/spring-portrait-003.jpg",
+      "image": "images/photos/nonni's-garden/DSC_3285.jpg",
+      "alt": "A common moth enjoys the pollen of a yellow daisey",
+      "sortOrder": 2
+    },
+    {
+      "id": "photo-016",
+      "galleryId": "gallery-002",
+      "filename": "spring-portrait-004.jpg",
+      "thumbnail": "images/thumbnails/spring-portrait-004.jpg",
+      "image": "images/photos/nonni's-garden/DSC_3329.jpg",
+      "alt": "A blue hydrangea blooms next to a parched bird bath",
+      "sortOrder": 3
+    },
+    {
+      "id": "photo-017",
+      "galleryId": "gallery-002",
+      "filename": "DSC_3345.jpg",
+      "thumbnail": "images/thumbnails/spring-portrait-005.jpg",
+      "image": "images/photos/nonni's-garden/DSC_3345.jpg",
+      "alt": "Stained green with age, a trellis and its vines bathe in the sun above us",
+      "sortOrder": 4
+    },
+    {
+      "id": "photo-018",
+      "galleryId": "gallery-002",
+      "filename": "DSC_3346.jpg",
+      "thumbnail": "images/thumbnails/spring-portrait-006.jpg",
+      "image": "images/photos/nonni's-garden/DSC_3346.jpg",
+      "alt": "A closer view of a rusted wind chime hanging from the well-loved trellis",
+      "sortOrder": 5
+    },
+    {
+      "id": "photo-019",
+      "galleryId": "gallery-002",
+      "filename": "DSC_3353.jpg",
+      "thumbnail": "images/thumbnails/spring-portrait-007.jpg",
+      "image": "images/photos/nonni's-garden/DSC_3353.jpg",
+      "alt": "Pink flowers on a vine bloom at the top of the trellis",
+      "sortOrder": 6
+    },
+    {
+      "id": "photo-020",
+      "galleryId": "gallery-002",
+      "filename": "DSC_3381.jpg",
+      "thumbnail": "images/thumbnails/spring-portrait-008.jpg",
+      "image": "images/photos/nonni's-garden/DSC_3381.jpg",
+      "alt": "Peaking through the weeping branches of a tree as they sway around a mother and child effigy hung on its trunk",
+      "sortOrder": 7
+    },
+    {
+      "id": "photo-021",
+      "galleryId": "gallery-003",
+      "filename": "DSC_0058.jpg",
+      "thumbnail": "images/thumbnails/senior-portrait-001.jpg",
+      "image": "images/photos/scenes-around-town/DSC_0058.jpg",
+      "alt": "Empty railroad tracks disappears into a foggy winter landscape",
+      "sortOrder": 1
+    },
+    {
+      "id": "photo-022",
+      "galleryId": "gallery-003",
+      "filename": "DSC_0102.jpg",
+      "thumbnail": "images/thumbnails/senior-portrait-002.jpg",
+      "image": "images/photos/scenes-around-town/DSC_0102.jpg",
+      "alt": "Fluffy white clouds roll against a large blue sky above a small castle and fall foliage",
+      "sortOrder": 2
+    },
+    {
+      "id": "photo-023",
+      "galleryId": "gallery-003",
+      "filename": "DSC_0128.jpg",
+      "thumbnail": "images/thumbnails/senior-portrait-003.jpg",
+      "image": "images/photos/scenes-around-town/DSC_0128.jpg",
+      "alt": "Red gondolas on a ferris wheel are prepared to load delighted patreons at the local fair",
+      "sortOrder": 3
+    },
+    {
+      "id": "photo-024",
+      "galleryId": "gallery-003",
+      "filename": "DSC_0902.jpg",
+      "thumbnail": "images/thumbnails/senior-portrait-004.jpg",
+      "image": "images/photos/scenes-around-town/DSC_0902.jpg",
+      "alt": "In black and white, children enjoy a rocket ship swing ride on bustling fair grounds",
+      "sortOrder": 4
+    },
+    {
+      "id": "photo-025",
+      "galleryId": "gallery-003",
+      "filename": "DSC_2346.jpg",
+      "thumbnail": "images/thumbnails/senior-portrait-005.jpg",
+      "image": "images/photos/scenes-around-town/DSC_2346.jpg",
+      "alt": "A lonely crow rests on empty train tracks in the height of summer",
+      "sortOrder": 5
+    },
+    {
+      "id": "photo-026",
+      "galleryId": "gallery-003",
+      "filename": "DSC_2350.jpg",
+      "thumbnail": "images/thumbnails/senior-portrait-006.jpg",
+      "image": "images/photos/scenes-around-town/DSC_2350.jpg",
+      "alt": "A crow takes flight after having a rest on the train tracks",
+      "sortOrder": 6
+    },
+    {
+      "id": "photo-027",
+      "galleryId": "gallery-003",
+      "filename": "DSC_2388.jpg",
+      "thumbnail": "images/thumbnails/senior-portrait-007.jpg",
+      "image": "images/photos/scenes-around-town/DSC_2388.jpg",
+      "alt": "A bee visits a wildflower blooming on the road side in grayscale",
+      "sortOrder": 7
+    },
+    {
+      "id": "photo-028",
+      "galleryId": "gallery-003",
+      "filename": "DSC_2424.jpg",
+      "thumbnail": "images/thumbnails/senior-portrait-008.jpg",
+      "image": "images/photos/scenes-around-town/DSC_2424.jpg",
+      "alt": "Yellow wildflowers thrive in the abandoned lot next to Sam's Flower Stand, both of which have seen better days.",
+      "sortOrder": 8
+    }
+  ]
+}
